@@ -134,7 +134,7 @@
                 "open_issues": 11,
                 "owner": "raaqimorg",
                 "repo": "qafiyah",
-                "stars": 121,
+                "stars": 122,
                 "topics": []
               },
               "first_seen": "2026-09-25T04:14:46.430Z"
@@ -567,11 +567,11 @@
                     "id": 483644,
                     "language": "Kotlin",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-12-01T05:07:33Z",
-                    "open_issues": 459,
+                    "last_commit": "2026-12-02T20:34:06Z",
+                    "open_issues": 461,
                     "owner": "quran",
                     "repo": "quran_android",
-                    "stars": 2454,
+                    "stars": 2455,
                     "topics": [
                       "android",
                       "quran"
@@ -817,11 +817,11 @@
                     "id": 483644,
                     "language": "Kotlin",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-12-01T05:07:33Z",
-                    "open_issues": 459,
+                    "last_commit": "2026-12-02T20:34:06Z",
+                    "open_issues": 461,
                     "owner": "quran",
                     "repo": "quran_android",
-                    "stars": 2454,
+                    "stars": 2455,
                     "topics": [
                       "android",
                       "quran"
@@ -1211,7 +1211,7 @@
                     "id": 55992036,
                     "language": "Swift",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T02:39:33Z",
+                    "last_commit": "2026-12-02T20:51:48Z",
                     "open_issues": 80,
                     "owner": "quran",
                     "repo": "quran-ios",
@@ -1309,7 +1309,7 @@
                     "id": 1147476674,
                     "language": "TypeScript",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-12-01T10:13:01Z",
+                    "last_commit": "2026-12-02T03:02:42Z",
                     "open_issues": 0,
                     "owner": "MihrabHQ",
                     "repo": "Mihrab",
@@ -1352,7 +1352,7 @@
                     "language": "TypeScript",
                     "license": "MIT",
                     "last_commit": "2026-11-06T20:50:54Z",
-                    "open_issues": 12,
+                    "open_issues": 11,
                     "owner": "adelpro",
                     "repo": "open-mushaf-native",
                     "stars": 46,
@@ -1878,7 +1878,7 @@
                 "open_issues": 33,
                 "owner": "fawazahmed0",
                 "repo": "quran-api",
-                "stars": 1226,
+                "stars": 1227,
                 "topics": [
                   "al-quran",
                   "api",
@@ -1991,7 +1991,7 @@
                 "open_issues": 81,
                 "owner": "fawazahmed0",
                 "repo": "hadith-api",
-                "stars": 596,
+                "stars": 598,
                 "topics": [
                   "api",
                   "free",
@@ -2021,7 +2021,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-10-30T20:16:45Z",
-                "open_issues": 355,
+                "open_issues": 71,
                 "owner": "sunnah-com",
                 "repo": "api",
                 "stars": 525,
@@ -2163,7 +2163,7 @@
                 "open_issues": 11,
                 "owner": "raaqimorg",
                 "repo": "qafiyah",
-                "stars": 121,
+                "stars": 122,
                 "topics": []
               },
               "first_seen": "2026-09-25T04:14:46.430Z"
@@ -2316,7 +2316,7 @@
                     "open_issues": 10,
                     "owner": "batoulapps",
                     "repo": "adhan-kotlin",
-                    "stars": 228,
+                    "stars": 229,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T10:40:45.455Z"
@@ -2725,7 +2725,7 @@
                     "open_issues": 1,
                     "owner": "davidpet86",
                     "repo": "Adhan-csharp",
-                    "stars": 18,
+                    "stars": 19,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T10:40:45.455Z"
@@ -2804,7 +2804,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-08-06T07:09:23Z",
-                    "open_issues": 1,
+                    "open_issues": 0,
                     "owner": "dralshehri",
                     "repo": "hijridate",
                     "stars": 87,
@@ -3413,7 +3413,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T15:10:46.434Z",
+    "last_updated": "2026-12-02T20:53:06.535Z",
     "original_repository_info": {
       "archived": false,
       "description": "A currated list of Open Source Resources to encourage and help muslim developers produce more islamic apps.",
